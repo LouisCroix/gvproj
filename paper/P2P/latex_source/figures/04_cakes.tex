@@ -1,0 +1,13 @@
+
+\begin{figure*}
+\centering
+\ifwatermark
+\includegraphics[trim={0 0 0 0},clip,width=\textwidth]{figures_wm/04_cakes_v2.pdf}
+\else
+\includegraphics[trim={0 0 0 0},clip,width=\textwidth]{figures/04_cakes_xl.pdf}
+\fi
+\caption{Content modification through attention injection. 
+We start from an original image generated from the prompt "lemon cake", and modify the text prompt to a variety of other cakes.
+On the top rows, we inject the attention weights of the original image during the diffusion process. On the bottom, we only use the same random seeds as the original image, without injecting the attention weights. The latter leads to a completely new structure that is hardly related to the original image.}
+\label{fig:cakes} 
+\end{figure*}

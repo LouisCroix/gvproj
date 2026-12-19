@@ -1,0 +1,167 @@
+% \usepackage{hyperref}
+\usepackage{amsmath}
+% \usepackage{graphicx}
+\usepackage{comment}
+%\usepackage{kbordermatrix}
+\usepackage{multirow,bigdelim}
+\usepackage{lipsum}
+\usepackage{array}
+\usepackage{wrapfig}
+
+% \usepackage{csvsimple}
+\usepackage{adjustbox}
+\usepackage{overpic}
+\usepackage{makecell}
+% \usepackage{float}
+\usepackage[normalem]{ulem}
+\usepackage{blindtext}
+\usepackage{xcolor}
+\usepackage{soul}
+\usepackage{cleveref}
+\usepackage{amsfonts}
+\usepackage[linesnumbered, boxed, ruled]{algorithm2e}
+\newcolumntype{C}[1]{>{\centering\let\newline\\\arraybackslash\hspace{0pt}}m{#1}}
+
+\newcommand{\hlc}[2][color]{{\sethlcolor{#1}\hl{#2}}}
+
+\newif\ifdraft
+% \drafttrue
+\draftfalse
+
+\ifdraft
+%Our comments:
+\definecolor{darkg}{rgb}{0,0.4,0}
+\newcommand{\dcc}[1]{{\color{red}[\textbf{DC:} #1]}}
+\newcommand{\ahc}[1]{{\color{purple}[\textbf{AH:} #1]}}
+\newcommand{\jtc}[1]{{\color{blue}[\textbf{JT:} #1]}}
+\newcommand{\kac}[1]{{\color{teal}[\textbf{KA:} #1]}}
+\newcommand{\ypc}[1]{{\color{violet}[\textbf{YP} #1]}}
+\newcommand{\rmc}[1]{{\color{darkg}[\textbf{RM:} #1]}}
+
+%Noticable new adds:
+\newcommand{\dc}[1]{{\color{red}#1}}
+\newcommand{\ah}[1]{{\color{purple}#1}}
+\newcommand{\jt}[1]{{\color{blue}#1}}
+\newcommand{\ka}[1]{{\color{teal}#1}}
+\newcommand{\yp}[1]{{\color{violet}#1}}
+\newcommand{\ron}[1]{{\color{darkg}#1}}
+
+
+% \newcommand{\drop}[1]{{\color{pink}#1}}
+\newcommand{\rev}[1]{{\color{brown}#1}}
+% \newcommand{\rev}[1]{{\hlc[pink]{#1}}}
+%  \newcommand{\hmdrop}[1]{{\color{teal}#1}}
+
+\newcommand{\drop}[1]{}
+
+% removal candidates
+% \newcommand{\nuke}[1]{{\color{brown}#1}}
+% editing candidates
+% \newcommand{\tune}[1]{{\hlc[pink]{#1}}}
+
+% mark content changed for camera ready
+% \newcommand{\cradd}[1]{{\color{blue}#1}}
+% \newcommand{\crmv}[1]{{\color{red}#1}}
+
+\newcommand{\cradd}[1]{{\color{black}#1}}
+\newcommand{\crmv}[1]{{\color{black}#1}}
+
+\else
+\newcommand{\ahc}[1]{}
+\newcommand{\dcc}[1]{}
+\newcommand{\jtc}[1]{}
+\newcommand{\kac}[1]{}
+\newcommand{\ypc}[1]{}
+\newcommand{\rmc}[1]{}
+\newcommand{\dc}[1]{{\color{black}#1}}
+\newcommand{\ah}[1]{{\color{black}#1}}
+\newcommand{\jt}[1]{{\color{black}#1}}
+\newcommand{\ka}[1]{{\color{black}#1}}
+\newcommand{\yp}[1]{{\color{black}#1}}
+\newcommand{\ron}[1]{{\color{black}#1}}
+\fi
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Mi}{\hat{M}_{l-1}}
+\newcommand{\Mo}{\hat{M}_{l}}
+\newcommand{\dVi}{\Delta \hat{V}_{l-1}}
+\newcommand{\dVo}{\Delta \hat{V}_{l}}
+\newcommand{\Vi}{\hat{V}_{l-1}}
+\newcommand{\Vo}{\hat{V}_{l}}
+\newcommand{\dEo}{\Delta \hat{E}_{l}}
+\newcommand{\Ci}{\hat{C}_{l-1}}
+\newcommand{\Wo}{W_{l}}
+\newcommand{\partmesh}{PartMesh}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\norm}[1]{\left\Vert #1 \right\Vert_2}
+
+
+
+\newcommand{\ourmethod}{StyleGAN-NADA}
+
+% \newcommand{\rev}[1]{{\color{black}#1}}
+% \newcommand{\revb}[1]{{\color{black}#1}}
+% \newcommand{\revg}[1]{{\color{black}#1}}
+
+\def\naive{na\"{\i}ve\xspace}
+\def\Naive{Na\"{\i}ve\xspace}
+
+\newcommand{\w}{$\mathcal{W}$\xspace}
+\newcommand{\wplus}{$\mathcal{W}+$\xspace}
+
+\makeatletter
+\DeclareRobustCommand\onedot{\futurelet\@let@token\@onedot}
+\def\@onedot{\ifx\@let@token.\else.\null\fi\xspace}
+
+\def\eg{\emph{e.g}\onedot}
+\def\Eg{\emph{E.g}\onedot}
+\def\ie{\emph{i.e}\onedot}
+\def\Ie{\emph{I.e}\onedot}
+\def\etc{\emph{etc}\onedot}
+\def\etal{\emph{et al}\onedot}
+\makeatother
+% % for tikz package
+% \usepackage{pgfplots}
+% \pgfplotsset{compat=newest}
+% \usepgfplotslibrary{groupplots}
+% \usepgfplotslibrary{dateplot}
+% % end tikz package
+
+\usepackage[bottom]{footmisc}
+\raggedbottom
+
+\usepackage{arydshln}
+
+\makeatletter
+\def\blfootnote{\xdef\@thefnmark{}\@footnotetext}
+\makeatother
+
+
+% licenses
+\newcommand{\ccbync}{\href{https://creativecommons.org/licenses/by-nc/4.0/legalcode}{CC BY-NC 4.0}}
+
+\newcommand{\cczero}{\href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0 1.0}}
+
+\newcommand{\ccbyncsa}{\href{https://creativecommons.org/licenses/by-nc-sa/4.0/}{CC BY-NC-SA 4.0}}
+
+\newcommand{\nvsrc}{\href{https://nvlabs.github.io/stylegan2/license.html
+}{Nvidia Source Code License-NC}}
+
+\newcommand{\bsd}{\href{https://opensource.org/licenses/BSD-3-Clause}{BSD 3-Clause}}
+
+\newcommand{\mitlic}{\href{https://opensource.org/licenses/MIT}{MIT License}}
+
+\newcommand{\adblic}{\href{https://github.com/utkarshojha/few-shot-gan-adaptation/blob/main/LICENSE.txt}{Adobe Research License}}
+
+\DeclareMathOperator*{\argmin}{arg\,min}
+
+%real numbers
+\newcommand{\naturals}{\mathbb{N}}
+\newcommand{\reals}{\mathbb{R}}
+\newcommand{\attmask}{M}
+\newcommand{\pixelmod}{i}
+\newcommand{\textmod}{p}
+
+\newif\ifwatermark
+\watermarktrue
+\draftfalse

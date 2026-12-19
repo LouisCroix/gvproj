@@ -1,0 +1,31 @@
+
+\section{Introduction}
+
+Recently, large-scale language-image (LLI) models, such as Imagen~\cite{saharia2022photorealistic}, DALL·E 2~\cite{ramesh2022hierarchical} and Parti~\cite{yu2022scaling}, have shown phenomenal generative semantic and compositional power, and gained unprecedented attention from the research community and the public eye. 
+These LLI models are trained on extremely large language-image datasets and use state-of-the-art image generative models including auto-regressive and diffusion models. 
+However, these models do not provide simple editing means, and generally lack control over specific semantic regions of a given image. In particular, even the slightest change in the textual prompt may lead to a completely different output image.
+%
+
+
+To circumvent this, LLI-based methods \cite{nichol2021glide, avrahami2022blendedlatent, ramesh2022hierarchical}
+require the user to explicitly mask a part of the image to be inpainted, and drive the edited image to change in the masked area only, while matching the background of the original image. This approach has provided appealing results, however, the masking procedure is cumbersome, hampering quick and intuitive text-driven editing. Moreover, masking the image content removes important structural information, which is completely ignored in the inpainting process. Therefore, some editing capabilities are out of the inpainting scope, such as modifying the texture of a specific object.
+
+
+
+
+
+In this paper, we introduce an intuitive and powerful \textit{textual editing} 
+method to semantically edit images in pre-trained text-conditioned diffusion models via \textit{Prompt-to-Prompt} manipulations. To do so, we dive deep into the cross-attention layers and explore their semantic strength as a handle to control the generated image. Specifically, we consider the internal \textit{cross-attention maps}, which are high-dimensional tensors that bind pixels and tokens extracted from the prompt text. We find that these maps contain rich semantic relations which critically affect the generated image. 
+
+
+Our key idea is that we can edit images by injecting the cross-attention maps during the diffusion process, controlling which pixels attend to which tokens of the prompt text during which diffusion steps. To apply our method to various creative editing applications, we show several methods to control the cross-attention maps through a simple and semantic interface (see \cref{fig:teaser}). The first is to change a single token's value in the prompt (e.g., ``dog" to ``cat"), while fixing the cross-attention maps, to preserve the scene composition. The second is to globally edit an image, e.g., change the style, by adding new words to the prompt and freezing the attention on previous tokens, while allowing new attention to flow to the new tokens. The third is to amplify or attenuate the semantic effect of a word in the generated image.
+
+
+
+
+Our approach constitutes an intuitive image editing interface through editing only the textual prompt, therefore called \textit{Prompt-to-Prompt}. This method enables various editing tasks, which are challenging otherwise, and does not requires model training, fine-tuning, extra data, or optimization. Throughout our analysis, we discover even more control over the generation process, recognizing a trade-off between the fidelity to the edited prompt and the source image. We even demonstrate that our method can be applied to real images by using an existing inversion process. Our experiments and numerous results show that our method enables seamless editing in an intuitive text-based manner over extremely diverse images.
+
+
+\input{figures/01_teaser}
+
+

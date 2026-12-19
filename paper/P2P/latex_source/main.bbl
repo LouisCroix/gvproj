@@ -1,0 +1,311 @@
+\begin{thebibliography}{10}
+
+\bibitem{abdal2019image2stylegan}
+Rameen Abdal, Yipeng Qin, and Peter Wonka.
+\newblock Image2stylegan: How to embed images into the stylegan latent space?
+\newblock In {\em Proceedings of the IEEE/CVF International Conference on
+  Computer Vision}, pages 4432--4441, 2019.
+
+\bibitem{abdal2021clip2stylegan}
+Rameen Abdal, Peihao Zhu, John Femiani, Niloy~J Mitra, and Peter Wonka.
+\newblock Clip2stylegan: Unsupervised extraction of stylegan edit directions.
+\newblock {\em arXiv preprint arXiv:2112.05219}, 2021.
+
+\bibitem{alaluf2022hyperstyle}
+Yuval Alaluf, Omer Tov, Ron Mokady, Rinon Gal, and Amit Bermano.
+\newblock Hyperstyle: Stylegan inversion with hypernetworks for real image
+  editing.
+\newblock In {\em Proceedings of the IEEE/CVF Conference on Computer Vision and
+  Pattern Recognition}, pages 18511--18521, 2022.
+
+\bibitem{avrahami2022blendedlatent}
+Omri Avrahami, Ohad Fried, and Dani Lischinski.
+\newblock Blended latent diffusion.
+\newblock {\em arXiv preprint arXiv:2206.02779}, 2022.
+
+\bibitem{avrahami2022blended}
+Omri Avrahami, Dani Lischinski, and Ohad Fried.
+\newblock Blended diffusion for text-driven editing of natural images.
+\newblock In {\em Proceedings of the IEEE/CVF Conference on Computer Vision and
+  Pattern Recognition}, pages 18208--18218, 2022.
+
+\bibitem{bar2022text2live}
+Omer Bar-Tal, Dolev Ofri-Amar, Rafail Fridman, Yoni Kasten, and Tali Dekel.
+\newblock Text2live: Text-driven layered image and video editing.
+\newblock {\em arXiv preprint arXiv:2204.02491}, 2022.
+
+\bibitem{bau2021paint}
+David Bau, Alex Andonian, Audrey Cui, YeonHwan Park, Ali Jahanian, Aude Oliva,
+  and Antonio Torralba.
+\newblock Paint by word, 2021.
+
+\bibitem{brock2018large}
+Andrew Brock, Jeff Donahue, and Karen Simonyan.
+\newblock Large scale gan training for high fidelity natural image synthesis.
+\newblock {\em arXiv preprint arXiv:1809.11096}, 2018.
+
+\bibitem{crowson2022vqgan}
+Katherine Crowson, Stella Biderman, Daniel Kornis, Dashiell Stander, Eric
+  Hallahan, Louis Castricato, and Edward Raff.
+\newblock Vqgan-clip: Open domain image generation and editing with natural
+  language guidance.
+\newblock {\em arXiv preprint arXiv:2204.08583}, 2022.
+
+\bibitem{dhariwal2021diffusion}
+Prafulla Dhariwal and Alexander Nichol.
+\newblock Diffusion models beat gans on image synthesis.
+\newblock {\em Advances in Neural Information Processing Systems},
+  34:8780--8794, 2021.
+
+\bibitem{ding2021cogview}
+Ming Ding, Zhuoyi Yang, Wenyi Hong, Wendi Zheng, Chang Zhou, Da~Yin, Junyang
+  Lin, Xu~Zou, Zhou Shao, Hongxia Yang, et~al.
+\newblock Cogview: Mastering text-to-image generation via transformers.
+\newblock {\em Advances in Neural Information Processing Systems},
+  34:19822--19835, 2021.
+
+\bibitem{esser2021taming}
+Patrick Esser, Robin Rombach, and Bjorn Ommer.
+\newblock Taming transformers for high-resolution image synthesis.
+\newblock In {\em Proceedings of the IEEE/CVF conference on computer vision and
+  pattern recognition}, pages 12873--12883, 2021.
+
+\bibitem{gafni2022make}
+Oran Gafni, Adam Polyak, Oron Ashual, Shelly Sheynin, Devi Parikh, and Yaniv
+  Taigman.
+\newblock Make-a-scene: Scene-based text-to-image generation with human priors.
+\newblock {\em arXiv preprint arXiv:2203.13131}, 2022.
+
+\bibitem{gal2021stylegan}
+Rinon Gal, Or~Patashnik, Haggai Maron, Gal Chechik, and Daniel Cohen-Or.
+\newblock Stylegan-nada: Clip-guided domain adaptation of image generators.
+\newblock {\em arXiv preprint arXiv:2108.00946}, 2021.
+
+\bibitem{goodfellow2014generative}
+Ian Goodfellow, Jean Pouget-Abadie, Mehdi Mirza, Bing Xu, David Warde-Farley,
+  Sherjil Ozair, Aaron Courville, and Yoshua Bengio.
+\newblock Generative adversarial nets.
+\newblock {\em Advances in neural information processing systems}, 27, 2014.
+
+\bibitem{hinz2020semantic}
+Tobias Hinz, Stefan Heinrich, and Stefan Wermter.
+\newblock Semantic object accuracy for generative text-to-image synthesis.
+\newblock {\em IEEE transactions on pattern analysis and machine intelligence},
+  2020.
+
+\bibitem{ho2020denoising}
+Jonathan Ho, Ajay Jain, and Pieter Abbeel.
+\newblock Denoising diffusion probabilistic models.
+\newblock {\em Advances in Neural Information Processing Systems},
+  33:6840--6851, 2020.
+
+\bibitem{ho2021classifier}
+Jonathan Ho and Tim Salimans.
+\newblock Classifier-free diffusion guidance.
+\newblock In {\em NeurIPS 2021 Workshop on Deep Generative Models and
+  Downstream Applications}, 2021.
+
+\bibitem{karras2021alias}
+Tero Karras, Miika Aittala, Samuli Laine, Erik H{\"a}rk{\"o}nen, Janne
+  Hellsten, Jaakko Lehtinen, and Timo Aila.
+\newblock Alias-free generative adversarial networks.
+\newblock {\em Advances in Neural Information Processing Systems}, 34:852--863,
+  2021.
+
+\bibitem{karras2019style}
+Tero Karras, Samuli Laine, and Timo Aila.
+\newblock A style-based generator architecture for generative adversarial
+  networks.
+\newblock In {\em Proceedings of the IEEE conference on computer vision and
+  pattern recognition}, pages 4401--4410, 2019.
+
+\bibitem{karras2020analyzing}
+Tero Karras, Samuli Laine, Miika Aittala, Janne Hellsten, Jaakko Lehtinen, and
+  Timo Aila.
+\newblock Analyzing and improving the image quality of stylegan.
+\newblock In {\em Proceedings of the IEEE/CVF Conference on Computer Vision and
+  Pattern Recognition}, pages 8110--8119, 2020.
+
+\bibitem{kim2022diffusionclip}
+Gwanghyun Kim, Taesung Kwon, and Jong~Chul Ye.
+\newblock Diffusionclip: Text-guided diffusion models for robust image
+  manipulation.
+\newblock In {\em Proceedings of the IEEE/CVF Conference on Computer Vision and
+  Pattern Recognition}, pages 2426--2435, 2022.
+
+\bibitem{kwon2021clipstyler}
+Gihyun Kwon and Jong~Chul Ye.
+\newblock Clipstyler: Image style transfer with a single text condition.
+\newblock {\em arXiv preprint arXiv:2112.00374}, 2021.
+
+\bibitem{lample2017fader}
+Guillaume Lample, Neil Zeghidour, Nicolas Usunier, Antoine Bordes, Ludovic
+  Denoyer, and Marc'Aurelio Ranzato.
+\newblock Fader networks: Manipulating images by sliding attributes.
+\newblock {\em Advances in neural information processing systems}, 30, 2017.
+
+\bibitem{li2019controllable}
+Bowen Li, Xiaojuan Qi, Thomas Lukasiewicz, and Philip Torr.
+\newblock Controllable text-to-image generation.
+\newblock {\em Advances in Neural Information Processing Systems}, 32, 2019.
+
+\bibitem{li2019object}
+Wenbo Li, Pengchuan Zhang, Lei Zhang, Qiuyuan Huang, Xiaodong He, Siwei Lyu,
+  and Jianfeng Gao.
+\newblock Object-driven text-to-image synthesis via adversarial training.
+\newblock In {\em Proceedings of the IEEE/CVF Conference on Computer Vision and
+  Pattern Recognition}, pages 12174--12182, 2019.
+
+\bibitem{mokady2022self}
+Ron Mokady, Omer Tov, Michal Yarom, Oran Lang, Inbar Mosseri, Tali Dekel,
+  Daniel Cohen-Or, and Michal Irani.
+\newblock Self-distilled stylegan: Towards generation from internet photos.
+\newblock In {\em Special Interest Group on Computer Graphics and Interactive
+  Techniques Conference Proceedings}, pages 1--9, 2022.
+
+\bibitem{nichol2021glide}
+Alex Nichol, Prafulla Dhariwal, Aditya Ramesh, Pranav Shyam, Pamela Mishkin,
+  Bob McGrew, Ilya Sutskever, and Mark Chen.
+\newblock Glide: Towards photorealistic image generation and editing with
+  text-guided diffusion models.
+\newblock {\em arXiv preprint arXiv:2112.10741}, 2021.
+
+\bibitem{patashnik2021styleclip}
+Or~Patashnik, Zongze Wu, Eli Shechtman, Daniel Cohen-Or, and Dani Lischinski.
+\newblock Styleclip: Text-driven manipulation of stylegan imagery.
+\newblock {\em arXiv preprint arXiv:2103.17249}, 2021.
+
+\bibitem{qiao2019learn}
+Tingting Qiao, Jing Zhang, Duanqing Xu, and Dacheng Tao.
+\newblock Learn, imagine and create: Text-to-image generation from prior
+  knowledge.
+\newblock {\em Advances in neural information processing systems}, 32, 2019.
+
+\bibitem{qiao2019mirrorgan}
+Tingting Qiao, Jing Zhang, Duanqing Xu, and Dacheng Tao.
+\newblock Mirrorgan: Learning text-to-image generation by redescription.
+\newblock In {\em Proceedings of the IEEE/CVF Conference on Computer Vision and
+  Pattern Recognition}, pages 1505--1514, 2019.
+
+\bibitem{radford2021learning}
+Alec Radford, Jong~Wook Kim, Chris Hallacy, Aditya Ramesh, Gabriel Goh,
+  Sandhini Agarwal, Girish Sastry, Amanda Askell, Pamela Mishkin, Jack Clark,
+  et~al.
+\newblock Learning transferable visual models from natural language
+  supervision.
+\newblock {\em arXiv preprint arXiv:2103.00020}, 2021.
+
+\bibitem{ramesh2022hierarchical}
+Aditya Ramesh, Prafulla Dhariwal, Alex Nichol, Casey Chu, and Mark Chen.
+\newblock Hierarchical text-conditional image generation with clip latents.
+\newblock {\em arXiv preprint arXiv:2204.06125}, 2022.
+
+\bibitem{ramesh2021zero}
+Aditya Ramesh, Mikhail Pavlov, Gabriel Goh, Scott Gray, Chelsea Voss, Alec
+  Radford, Mark Chen, and Ilya Sutskever.
+\newblock Zero-shot text-to-image generation.
+\newblock In {\em International Conference on Machine Learning}, pages
+  8821--8831. PMLR, 2021.
+
+\bibitem{roich2021pivotal}
+Daniel Roich, Ron Mokady, Amit~H. Bermano, and Daniel Cohen-Or.
+\newblock Pivotal tuning for latent-based editing of real images.
+\newblock {\em ACM Transactions on Graphics (TOG)}, 2022.
+
+\bibitem{rombach2021highresolution}
+Robin Rombach, Andreas Blattmann, Dominik Lorenz, Patrick Esser, and Björn
+  Ommer.
+\newblock High-resolution image synthesis with latent diffusion models, 2021.
+
+\bibitem{ronneberger2015u}
+Olaf Ronneberger, Philipp Fischer, and Thomas Brox.
+\newblock U-net: Convolutional networks for biomedical image segmentation.
+\newblock In {\em International Conference on Medical image computing and
+  computer-assisted intervention}, pages 234--241. Springer, 2015.
+
+\bibitem{saharia2022photorealistic}
+Chitwan Saharia, William Chan, Saurabh Saxena, Lala Li, Jay Whang, Emily
+  Denton, Seyed Kamyar~Seyed Ghasemipour, Burcu~Karagol Ayan, S~Sara Mahdavi,
+  Rapha~Gontijo Lopes, Tim Salimans, Tim Salimans, Jonathan Ho, David~J Fleet,
+  and Mohammad Norouzi.
+\newblock Photorealistic text-to-image diffusion models with deep language
+  understanding.
+\newblock {\em arXiv preprint arXiv:2205.11487}, 2022.
+
+\bibitem{sohl2015deep}
+Jascha Sohl-Dickstein, Eric Weiss, Niru Maheswaranathan, and Surya Ganguli.
+\newblock Deep unsupervised learning using nonequilibrium thermodynamics.
+\newblock In {\em International Conference on Machine Learning}, pages
+  2256--2265. PMLR, 2015.
+
+\bibitem{song2020denoising}
+Jiaming Song, Chenlin Meng, and Stefano Ermon.
+\newblock Denoising diffusion implicit models.
+\newblock In {\em International Conference on Learning Representations}, 2020.
+
+\bibitem{song2019generative}
+Yang Song and Stefano Ermon.
+\newblock Generative modeling by estimating gradients of the data distribution.
+\newblock {\em Advances in Neural Information Processing Systems}, 32, 2019.
+
+\bibitem{tao2020df}
+Ming Tao, Hao Tang, Songsong Wu, Nicu Sebe, Xiao-Yuan Jing, Fei Wu, and Bingkun
+  Bao.
+\newblock Df-gan: Deep fusion generative adversarial networks for text-to-image
+  synthesis.
+\newblock {\em arXiv preprint arXiv:2008.05865}, 2020.
+
+\bibitem{tov2021designing}
+Omer Tov, Yuval Alaluf, Yotam Nitzan, Or~Patashnik, and Daniel Cohen-Or.
+\newblock Designing an encoder for stylegan image manipulation.
+\newblock {\em arXiv preprint arXiv:2102.02766}, 2021.
+
+\bibitem{NIPS2017_3f5ee243}
+Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones,
+  Aidan~N Gomez, \L{}ukasz Kaiser, and Illia Polosukhin.
+\newblock Attention is all you need.
+\newblock In {\em Advances in Neural Information Processing Systems},
+  volume~30, 2017.
+
+\bibitem{Wang2021HighFidelityGI}
+Tengfei Wang, Yong Zhang, Yanbo Fan, Jue Wang, and Qifeng Chen.
+\newblock High-fidelity gan inversion for image attribute editing.
+\newblock {\em ArXiv}, abs/2109.06590, 2021.
+
+\bibitem{xia2021tedigan}
+Weihao Xia, Yujiu Yang, Jing-Hao Xue, and Baoyuan Wu.
+\newblock Tedigan: Text-guided diverse face image generation and manipulation.
+\newblock In {\em Proceedings of the IEEE/CVF conference on computer vision and
+  pattern recognition}, pages 2256--2265, 2021.
+
+\bibitem{xia2021gan}
+Weihao Xia, Yulun Zhang, Yujiu Yang, Jing-Hao Xue, Bolei Zhou, and Ming-Hsuan
+  Yang.
+\newblock Gan inversion: A survey, 2021.
+
+\bibitem{yu2022scaling}
+Jiahui Yu, Yuanzhong Xu, Jing~Yu Koh, Thang Luong, Gunjan Baid, Zirui Wang,
+  Vijay Vasudevan, Alexander Ku, Yinfei Yang, Burcu~Karagol Ayan, et~al.
+\newblock Scaling autoregressive models for content-rich text-to-image
+  generation.
+\newblock {\em arXiv preprint arXiv:2206.10789}, 2022.
+
+\bibitem{zhang2018photographic}
+Zizhao Zhang, Yuanpu Xie, and Lin Yang.
+\newblock Photographic text-to-image synthesis with a hierarchically-nested
+  adversarial network.
+\newblock In {\em Proceedings of the IEEE conference on computer vision and
+  pattern recognition}, pages 6199--6208, 2018.
+
+\bibitem{zhu2020domain}
+Jiapeng Zhu, Yujun Shen, Deli Zhao, and Bolei Zhou.
+\newblock In-domain gan inversion for real image editing.
+\newblock {\em arXiv preprint arXiv:2004.00049}, 2020.
+
+\bibitem{zhu2016generative}
+Jun-Yan Zhu, Philipp Kr{\"a}henb{\"u}hl, Eli Shechtman, and Alexei~A Efros.
+\newblock Generative visual manipulation on the natural image manifold.
+\newblock In {\em European conference on computer vision}, pages 597--613.
+  Springer, 2016.
+
+\end{thebibliography}

@@ -126,8 +126,8 @@ class EditConfig:
         for name in ("tau", "self_replace_steps", "fixed_strength", "ema_decay", "min_strength"):
             if not 0 <= getattr(self, name) <= 1:
                 raise ValueError(f"{name} must be in [0,1].")
-        if self.inverse_guidance_scale != 1.0:
-            raise ValueError("The preregistered shared inversion uses CFG=1.")
+        if self.inverse_guidance_scale not in (1.0, 7.5):
+            raise ValueError("Supported inversion CFG values are 1 and 7.5.")
         if self.device == "cpu" and self.dtype != "float32":
             raise ValueError("Use dtype='float32' for CPU smoke tests.")
 
@@ -372,6 +372,8 @@ class Editor:
                 latents = scheduler.step(noise, t, latents, eta=0).prev_sample
                 if controller is not None:
                     controller.end_step()
+                    if hasattr(controller, "adjust_latents"):
+                        controller.adjust_latents(latents)
             if not torch.isfinite(latents).all():
                 raise FloatingPointError("Nonfinite sampled latent.")
             return self.decode(latents)
@@ -425,9 +427,14 @@ class Editor:
             latent = latent.to(self.dtype)
             inverse = self.scheduler(config, inverse=True)
             self.controller = None
-            context = self.embeddings([case.source_prompt])
+            guided = config.inverse_guidance_scale != 1
+            context = self.embeddings(["", case.source_prompt] if guided else [case.source_prompt])
             for t in inverse.timesteps:
-                noise = self.pipe.unet(inverse.scale_model_input(latent, t), t, encoder_hidden_states=context).sample
+                inputs = torch.cat([latent, latent]) if guided else latent
+                noise = self.pipe.unet(inverse.scale_model_input(inputs, t), t, encoder_hidden_states=context).sample
+                if guided:
+                    uncond, cond = noise.chunk(2)
+                    noise = uncond + config.inverse_guidance_scale * (cond - uncond)
                 latent = inverse.step(noise, t, latent).prev_sample
             sync(self.device)
             inverse_seconds = time.perf_counter() - start

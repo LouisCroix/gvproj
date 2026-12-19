@@ -21,6 +21,7 @@ def build_bundle():
             cell.execution_count = None
     with zipfile.ZipFile(ROOT / "adaptive_p2p_colab_bundle.zip", "w", zipfile.ZIP_DEFLATED) as archive:
         files = ["adaptive_p2p.py", "evaluate_adaptive_p2p.py", "requirements-adaptive.txt",
+                 "pilot_controller.py", "pilot_study.py", "run_pilot.py", "pilot_colab.ipynb", "PILOT.md",
                  "ADAPTIVE_P2P_README.md", "scripts/runtime_paths.py",
                  "prompt-to-prompt/seq_aligner.py", "prompt-to-prompt/ptp_utils.py", "prompt-to-prompt/LICENSE"]
         files += [p.relative_to(ROOT).as_posix() for directory in ("tests", "vendor")

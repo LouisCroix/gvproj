@@ -1,0 +1,14 @@
+\begin{figure*}[t]
+\centering
+\ifwatermark
+\includegraphics[trim={0 0 0 0},clip,width=\textwidth]{figures/04_real_images_v2.pdf}
+\else
+\includegraphics[trim={0 0 0 0},clip,width=\textwidth]{figures/04_real_images_v2.pdf}
+\fi
+\caption{Editing of real images. On the left, inversion results using DDIM \cite{song2020denoising} sampling. We reverse the diffusion process initialized on a given real image and text prompt. This results in a latent noise that produces an approximation to the input image when fed to the diffusion process. 
+Afterward, on the right, we apply our Prompt-to-Prompt technique to edit the images. }
+\label{fig:real_images} 
+\end{figure*}
+
+
+

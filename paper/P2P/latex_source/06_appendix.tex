@@ -1,0 +1,53 @@
+\section{Background}\label{sec:background}
+
+\subsection{Diffusion Models}
+Diffusion Denoising Probabilistic Models (DDPM)~\cite{sohl2015deep,ho2020denoising} are generative latent variable models that aim to model a distribution $p_\theta(x_0)$ that approximates the data distribution $q(x_0)$ and easy to sample from. DDPMs model a ``forward process'' in the space of $x_0$ from data to noise.\footnote{This process is called ``forward'' due to its procedure progressing from $x_0$ to $x_T$.} This process is a Markov chain starting from $x_0$, where we gradually add noise to the data to generate the latent variables $x_1,\ldots,x_T\in X$. The sequence of latent variables therefore follows $q(x_1,\ldots,x_t\mid x_0)=\prod_{i=1}^{t}q(x_t\mid x_{t-1})$, where a step in the forward process is defined as a Gaussian transition $q(x_t\mid x_{t-1}):=N(x_t;\sqrt{1-\beta_t}x_{t-1},\beta_t I)$ parameterized by a schedule $\beta_0,\ldots,\beta_T\in (0,1)$. When $T$ is large enough, the last noise vector $x_T$ nearly follows an isotropic Gaussian distribution.
+
+An interesting property of the forward process is that one can express the latent variable $x_t$ directly as the following linear combination of noise and $x_0$ without sampling intermediate latent vectors:
+\begin{equation}
+  x_t = \sqrt{\alpha_t}x_0+\sqrt{1-\alpha_t}w,~~w\sim N(0,I),\label{eq:xtsamplefromx0}  
+\end{equation}
+where $\alpha_t:=\prod_{i=1}^{t}(1-\beta_i)$.
+
+In order to sample from the distribution $q(x_0)$, we define the dual ``reverse process'' $p(x_{t-1}\mid x_t)$ from isotropic Gaussian noise $x_T$ to data by sampling the posteriors $q(x_{t-1} \mid x_t)$. Since the intractable reverse process $q(x_{t-1} \mid x_t)$ depends on the unknown data distribution $q(x_0)$, we approximate it with a parameterized Gaussian transition network $p_\theta(x_{t-1}\mid x_t):=N(x_{t-1}\mid \mu_\theta(x_t,t),\Sigma_\theta(x_t,t))$. The $\mu_\theta(x_t,t)$ can be replaced~\cite{ho2020denoising} by predicting the noise $\eps_\theta(x_t,t)$ added to $x_0$ using equation~\ref{eq:xtsamplefromx0}. 
+
+Under this definition, we use Bayes' theorem to approximate
+\begin{equation}
+\mu_\theta(x_t,t)=\frac{1}{\sqrt{\alpha_t}}\left(x_t-\frac{\beta_t}{\sqrt{1-\alpha_t}}\eps_\theta(x_t,t)\right).
+\end{equation}
+Once we have a trained $\eps_\theta(x_t,t)$, we can using the following sample method 
+\begin{equation}
+x_{t-1} = \mu_\theta(x_t,t)+\sigma_t z,~~z\sim N(0,I).
+\end{equation}
+We can control $\sigma_t$ of each sample stage, and in DDIMs~\cite{song2020denoising} the sampling process can be made deterministic using $\sigma_t=0$ in all the steps. The reverse process can finally be trained by solving the following optimization problem:
+
+$$\min_\theta L(\theta):=\min_\theta E_{x_0\sim q(x_0),w\sim N(0,I),t} \norm{w-\eps_\theta(x_t,t)}^2,$$
+teaching the parameters $\theta$ to fit $q(x_0)$ by maximizing a variational lower bound.
+
+
+\subsection{Cross-attention in Imagen}\label{sec:imagentextcondition}
+
+
+Imagen \cite{saharia2022photorealistic} consists of three text-conditioned diffusion models: A text-to-image $64\times 64$ model, and two super-resolution models -- $64\times 64 \to 256\times 256$ and $256\times 256 \to 1024\times 1024$.
+These predict the noise $\eps_\theta(z_t,c,t)$ via a U-shaped network, for $t$ ranging from $T$ to $1$. Where $z_t$ is the latent vector and $c$ is the text embedding. We highlight the differences between the three models:
+\begin{itemize}
+    \item \textbf{$64\times 64$} -- starts from a random noise, and uses the U-Net as in \cite{dhariwal2021diffusion}. This model is conditioned on text embeddings via both cross-attention layers at resolutions $[16, 8]$ and hybrid-attention layers at resolutions $[32, 16, 8]$ of the downsampling and upsampling within the U-Net.
+    \item \textbf{$64\times 64 \to 256\times 256$} -- conditions on a naively upsampled $64\times 64$ image. An efficient version of a U-Net is used, which includes Hybrid attention layers in the bottleneck (resolution of $32$).
+    \item \textbf{$256\times 256 \to 1024\times 1024$} -- conditions on a naively upsampled $256\times 256$ image. An efficient version of a U-Net is used, which only includes cross-attention layers in the bottleneck (resolution of $64$).
+\end{itemize}
+
+
+
+\input{figures/99_word_swap}
+
+\section{Additional results} \label{sec:results_supp}
+
+We provide additional examples, demonstrating our method over different editing operations. \cref{fig:supp_word_swapp} show word swap results, \cref{fig:supp_refine} show adding specification to an image, and \cref{fig:supp_reweight} show attention re-weighting.
+
+
+
+
+
+\input{figures/99_refine_supp}
+\input{figures/99_reweight_supp}
+

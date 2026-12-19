@@ -1,0 +1,75 @@
+\documentclass{article}
+
+\PassOptionsToPackage{numbers, compress}{natbib}
+% \usepackage{iclr2022_conference,times}
+\usepackage[preprint]{neurips_2022}
+
+\usepackage[utf8]{inputenc}
+
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{color, soulutf8}
+\usepackage[affil-it]{authblk}
+\input{macros}
+\newcommand*\samethanks[1][\value{footnote}]{\footnotemark[#1]}
+%\usepackage[symbol]{footmisc}
+\renewcommand{\thefootnote}{\fnsymbol{footnote}}
+
+
+\title{Prompt-to-Prompt Image Editing \\ with Cross Attention Control}
+
+
+% \author{Amir Hertz}
+% \author{Ron Mokady}
+% \author{Jay Tenenbaum}
+% \author{Kfir Aberman}
+% \author{Yael Pritch}
+% \author{Daniel Cohen-Or}
+% \affil{ Google Research}
+
+
+\author[1,2]{Amir Hertz\footnote{}~~}
+\author[1,2]{Ron Mokady\samethanks ~~}
+\author[1]{Jay Tenenbaum}
+\author[1]{Kfir Aberman}
+\author[1]{Yael Pritch}
+\author[1,2]{Daniel Cohen-Or\samethanks ~~}
+\affil[1]{ Google Research}
+\affil[2]{The Blavatnik School of Computer Science, Tel Aviv University}
+
+
+\renewcommand{\baselinestretch}{0.98}
+%\date{July 2022}
+
+% \newcommand{\fix}{\marginpar{FIX}}
+% \newcommand{\new}{\marginpar{NEW}}
+
+%\iclrfinalcopy % Uncomment for camera-ready version, but NOT for submission.
+
+\begin{document}
+
+\maketitle
+
+\input{00_abstract}
+
+\footnotetext{Performed this work while working at Google.}
+\input{01_intro}
+
+
+
+\input{02_related}
+
+\input{03_method}
+
+\input{04_experiments}
+
+\input{05_future}
+
+\bibliographystyle{plain}
+\bibliography{main}
+
+\appendix
+\input{06_appendix}
+
+\end{document}
+

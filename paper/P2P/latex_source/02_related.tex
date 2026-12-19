@@ -1,0 +1,44 @@
+\section{Related work}
+
+
+
+\input{figures/04_cakes}
+
+Image editing is one of the most fundamental tasks in computer graphics, encompassing the process of modifying an input image through the use of an auxiliary input, such as a label, scribble, mask, or reference image. 
+A specifically intuitive way to edit an image is through textual prompts provided by the user. 
+Recently, text-driven image manipulation has achieved significant progress using GANs
+~\cite{goodfellow2014generative,brock2018large,karras2021alias,karras2019style,karras2020analyzing}, which are known for their high-quality generation, in tandem with CLIP~\cite{radford2021learning}, which consists of a semantically rich joint image-text representation, trained over millions of text-image pairs. 
+Seminal works \cite{patashnik2021styleclip,gal2021stylegan, xia2021tedigan, abdal2021clip2stylegan} which combined these components were revolutionary, since they did not require extra manual labor, and produced highly realistic manipulations using text only.
+Bau et al. \cite{bau2021paint} further demonstrated how to use masks provided by the user, to localize the text-based editing and restrict the change to a specific spatial region. 
+However, while GAN-based image editing approaches succeed on highly-curated datasets \cite{mokady2022self}, e.g., human faces, they struggle over large and diverse datasets.
+
+To obtain more expressive generation capabilities, Crowson et al. \cite{crowson2022vqgan} use VQ-GAN \cite{esser2021taming}, trained over diverse data, as a backbone. 
+Other works~\cite{avrahami2022blended, kim2022diffusionclip} exploit the recent Diffusion models \cite{ho2020denoising,sohl2015deep,song2019generative,ho2020denoising,song2020denoising,rombach2021highresolution}, which achieve state-of-the-art generation quality over highly diverse datasets, often surpassing GANs~\cite{dhariwal2021diffusion}.
+Kim et al.~\cite{kim2022diffusionclip} show how to perform global changes, whereas Avrahami et al.~\cite{avrahami2022blended} successfully perform local manipulations using user-provided masks for guidance. 
+
+
+
+% 3. TEXT2Live - without GAN
+%%%%%%%%%%%%%%%%%%%%
+While most works that require only text (i.e., no masks) are limited to global editing  \cite{crowson2022vqgan, kwon2021clipstyler}, 
+Bar-Tal et al.~\cite{bar2022text2live} proposed a text-based localized editing technique without using any mask, showing impressive results.
+Yet, their techniques mainly allow changing textures, but not modifying complex structures, such as changing a bicycle to a car.
+Moreover, unlike our method, their approach requires training a network for each input.
+
+
+
+
+% 4. using text2images models (Imagen, Dall-e)
+%%%%%%%%%%%%%%%%%%%%. 
+
+Numerous works \cite{ding2021cogview,hinz2020semantic,tao2020df, li2019controllable,li2019object,qiao2019learn,qiao2019mirrorgan,ramesh2021zero,zhang2018photographic,crowson2022vqgan, gafni2022make, rombach2021highresolution} significantly advanced the generation of images conditioned on plain text, known as text-to-image synthesis. Several large-scale text-image models have recently emerged, such as Imagen~\cite{saharia2022photorealistic}, DALL-E2~\cite{ramesh2022hierarchical}, and Parti~\cite{yu2022scaling}, demonstrating unprecedented semantic generation. However, these models do not provide control over a generated image, specifically using text guidance only.
+Changing a single word in the original prompt associated with the image often leads to a completely different outcome. For instance, adding the adjective ``white'' to ``dog'' often changes the dog's shape.
+To overcome this, several works~\cite{nichol2021glide, avrahami2022blendedlatent} assume that the user provides a mask to restrict the area in which the changes are applied. 
+
+Unlike previous works, our method requires textual input only, by using the spatial information from the internal layers of the generative model itself. This offers the user a much more intuitive editing experience of modifying local or global details by merely modifying the text prompt. 
+
+
+
+
+
+

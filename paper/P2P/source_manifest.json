@@ -1,0 +1,243 @@
+{
+  "arxiv_version": "2208.01626v1",
+  "source_url": "https://arxiv.org/src/2208.01626v1",
+  "archive": "2208.01626v1-source.tar.gz",
+  "archive_sha256": "69cae70f22eac491b3fdcc8e70f291007161b2d56997be5a865df5ff2ae0ad38",
+  "files": [
+    {
+      "path": "00_abstract.tex",
+      "bytes": 1674,
+      "sha256": "b32258ca8c1055c3984d7461cc03a1eeb32f5033d66342dec4ea3882058bb70d"
+    },
+    {
+      "path": "01_intro.tex",
+      "bytes": 3693,
+      "sha256": "d4634220421a5f6f7fe7e40fa64a75992b6e9f46eba673e2030bdb4e7626646d"
+    },
+    {
+      "path": "02_related.tex",
+      "bytes": 4076,
+      "sha256": "f2273f6454e35ba820ee57aa6ab90168372e89c3dd73b435e0b8f5fb68fa6919"
+    },
+    {
+      "path": "03_method.tex",
+      "bytes": 12921,
+      "sha256": "7d147ac74707f1db9956f14cc70a8d640f263bd0e49b4ee9f480af847fac0e25"
+    },
+    {
+      "path": "04_experiments.tex",
+      "bytes": 6649,
+      "sha256": "d487882c16bcad0f1f5d5f3381f555e1a54cfe18636c54a512d1aa80f61a6a80"
+    },
+    {
+      "path": "05_future.tex",
+      "bytes": 2566,
+      "sha256": "4192206dd066251d3398413715a443d2f88f7b3192ccdf30647ef7ec5187fe43"
+    },
+    {
+      "path": "06_appendix.tex",
+      "bytes": 4687,
+      "sha256": "cdd3dffb32562eea030a6ce162953c42becb06324f9eba79f98ac91953ee12d2"
+    },
+    {
+      "path": "fancyhdr.sty",
+      "bytes": 20521,
+      "sha256": "b56ec4434b9f4607529a4b23dc68ad8d4b94f1f631c8cddaf7da78140d53a5ea"
+    },
+    {
+      "path": "figures/01_teaser.tex",
+      "bytes": 724,
+      "sha256": "382116ed93edea13fa6010083ce156df084f85e62935884f673d94259c573629"
+    },
+    {
+      "path": "figures/03_bird_and_bear.tex",
+      "bytes": 480,
+      "sha256": "4268f266fe40b4a8b9210cea0252934efba8809963e454c3ef9e755f3fc7a700"
+    },
+    {
+      "path": "figures/03_ca_diagram.tex",
+      "bytes": 1523,
+      "sha256": "a41e3547bf9162bdc0e059c5edc3ac5fd4aba9e038e75a949c6d7047b1778ff4"
+    },
+    {
+      "path": "figures/03_ca_diagram_image.pdf",
+      "bytes": 187594,
+      "sha256": "b8ab9dfb0a048ee208db079ebca9dedfd1c0f96dec0a97f640b2ef9680be2777"
+    },
+    {
+      "path": "figures/04_attention_level.tex",
+      "bytes": 975,
+      "sha256": "605f3d63af51d745a559a1ad26232cfca84c3f34da476f77c7c2a073336c5d4e"
+    },
+    {
+      "path": "figures/04_attention_reweight.tex",
+      "bytes": 517,
+      "sha256": "3f9623718d8cfc445d5ee696219fa8f701ee2bc802d16971b1aad63813c71460"
+    },
+    {
+      "path": "figures/04_butterfly.tex",
+      "bytes": 590,
+      "sha256": "d66ec32735b6f5c34c215691fe65c2c386b82c85b46f8b76914b0373b7f414f3"
+    },
+    {
+      "path": "figures/04_cakes.tex",
+      "bytes": 742,
+      "sha256": "4c9496a686f69a4812e93c8f1948b15f2d743fe766b623e6e336b5284ecec9f6"
+    },
+    {
+      "path": "figures/04_real_images.tex",
+      "bytes": 665,
+      "sha256": "a7144e80c620c78a5536532ab545357d93ab3aafbf4faaf94681b9b1edc5c142"
+    },
+    {
+      "path": "figures/04_real_images_v2.pdf",
+      "bytes": 3007922,
+      "sha256": "e42de7249cd67ada0aa05c51592eb429df0eb84497b6b5e2c538df20563d3380"
+    },
+    {
+      "path": "figures/04_self-inpainting.tex",
+      "bytes": 498,
+      "sha256": "b86c2d3f9a25cbe590138988daba8eb91c8bc8c750196882dde9509ca13fbb23"
+    },
+    {
+      "path": "figures/04_self-inpainting_image.pdf",
+      "bytes": 699565,
+      "sha256": "7d171d88b96cdedac794ffdd4c19fdbdc86f72635c2e9954724aa534a36dcd17"
+    },
+    {
+      "path": "figures/04_self-inpainting_v2.pdf",
+      "bytes": 4998501,
+      "sha256": "069007d5bca3bd12837209c79d2107f8e84e55637550e66cfa7a7f67559be01e"
+    },
+    {
+      "path": "figures/04_specification.tex",
+      "bytes": 392,
+      "sha256": "b50150668f7c39e0fb0f50ca2d07bea5565b415d3ce6ef82806672bd010aefb4"
+    },
+    {
+      "path": "figures/04_style-transfer.tex",
+      "bytes": 423,
+      "sha256": "41857ed6ecaeaee3be65d14f8feee1f459ea94980347f01d8f5c5f0f753cd0ba"
+    },
+    {
+      "path": "figures/04_style-transfer_image.pdf",
+      "bytes": 932069,
+      "sha256": "cf766684e3462099e78f841bbd6bc54c2ff41fe3d238214c7b4641e8f43f7693"
+    },
+    {
+      "path": "figures/05_limitation.tex",
+      "bytes": 281,
+      "sha256": "96773971992a1c4a1890cfde7cb2df8e03c4c3b98638e5840c1d786e34623436"
+    },
+    {
+      "path": "figures/05_limitations_image.pdf",
+      "bytes": 3583940,
+      "sha256": "3555c03807c492862d3c842655e5c018d0ed401216037d67ca3941a12fc9bb3a"
+    },
+    {
+      "path": "figures/99_refine_supp.tex",
+      "bytes": 345,
+      "sha256": "dfa08ff0775b3ba7b317054fb7a1868df464865d58293d474fe54fbaf2790248"
+    },
+    {
+      "path": "figures/99_reweight_supp.tex",
+      "bytes": 351,
+      "sha256": "7b1154067641a2b8815e9bef55b85dc84a64409ce806f455594db3b26057278b"
+    },
+    {
+      "path": "figures/99_word_swap.tex",
+      "bytes": 225,
+      "sha256": "015d899978d61f4d344b453c3d6907968c67cab11defda0dcb611b538c623f7a"
+    },
+    {
+      "path": "figures_wm/03_bird_and_bear.pdf",
+      "bytes": 664881,
+      "sha256": "73cdd60a272faba023ff5875acbb40a27d40103702e8657533666332f8877bda"
+    },
+    {
+      "path": "figures_wm/04_attention_level_v2.pdf",
+      "bytes": 1683451,
+      "sha256": "b0d876ffd5e81971cba81e7e3bb6b90a3c147bbcfec2ecc593233b51fabc04d4"
+    },
+    {
+      "path": "figures_wm/04_attention_reweight.pdf",
+      "bytes": 1067554,
+      "sha256": "6703c26b30672cbd5f4856b9a056eeaa7a526be1f5bc4c9b081f31942deef874"
+    },
+    {
+      "path": "figures_wm/04_butterfly.pdf",
+      "bytes": 1523961,
+      "sha256": "01aa5c86db40072598c3054c7698a6155f1635112ce87219d78bda3f64dbd391"
+    },
+    {
+      "path": "figures_wm/04_cakes_v2.pdf",
+      "bytes": 2003666,
+      "sha256": "b79dfcd76fa898a7ae5f68231780f0e262469a8e290dcd403d32a8e1c09e8c82"
+    },
+    {
+      "path": "figures_wm/04_specification_v2.pdf",
+      "bytes": 2890589,
+      "sha256": "a097ab0b2e260ab3d7c4e438782cc3bf0cb7e1af39daf2aeb15ed9f30fc9724b"
+    },
+    {
+      "path": "figures_wm/99_refine_supp_wm.pdf",
+      "bytes": 1885398,
+      "sha256": "74216b811d486f64448dcdc27d000eb9b972e2f519eef11cdd0f829260767fdb"
+    },
+    {
+      "path": "figures_wm/99_reweight_supp_wm.pdf",
+      "bytes": 3776920,
+      "sha256": "06e44b6157987331730f356bccc95696a280a35e4480323bcca19e39f62f6010"
+    },
+    {
+      "path": "figures_wm/99_word_swap.pdf",
+      "bytes": 2260441,
+      "sha256": "de3c6aa90635d2f2df2380320eaac763115935dac3a6dc53dbffad0495380a3b"
+    },
+    {
+      "path": "figures_wm/teaser_image.pdf",
+      "bytes": 800825,
+      "sha256": "6229d473fe1e313e67955faab9c0379ea0d8335692d6d671e412e9989e1a52af"
+    },
+    {
+      "path": "ieee_fullname.bst",
+      "bytes": 19905,
+      "sha256": "3de292cd2c8ec731cd5984287bf9788d506467780b74a7c689e1fe7d198a9644"
+    },
+    {
+      "path": "macros.tex",
+      "bytes": 4568,
+      "sha256": "31c1e4f248fc14a2a04697cda7d870914b716cabbbe070add897b3ef3e007063"
+    },
+    {
+      "path": "main.bbl",
+      "bytes": 13231,
+      "sha256": "803a6002f0b3bd812017d24a91f1f517804137e5f2416538b1443f0267b40c87"
+    },
+    {
+      "path": "main.bib",
+      "bytes": 50301,
+      "sha256": "37896b25158927ab249f19d2cddf8f47bd94f67fd417a1d3b19a0bb66a9b040b"
+    },
+    {
+      "path": "main.tex",
+      "bytes": 1503,
+      "sha256": "32da0af706d575ad88af83d7ab406ccd8f67f66ae1d07ea53b89067e3277bf09"
+    },
+    {
+      "path": "math_commands.tex",
+      "bytes": 12284,
+      "sha256": "90473c4d0542070db244cea73ef962d6cddc5b2a746757e6a40ddf5fdfb90ba9"
+    },
+    {
+      "path": "natbib.sty",
+      "bytes": 45154,
+      "sha256": "88bc70c0e48461934cab5b2accef06b74a8b3ac45ad03ccd3f2a6b7e0d6d530d"
+    },
+    {
+      "path": "neurips_2022.sty",
+      "bytes": 11563,
+      "sha256": "9d888b1aa18ca6aa074b905761c35dabe12d566f5c921d7d4fecfde178de4818"
+    }
+  ]
+}

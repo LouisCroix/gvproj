@@ -1,0 +1,96 @@
+
+
+
+
+\input{figures/04_style-transfer}
+
+\section{Applications} 
+\label{sec:app}
+
+
+Our method, described in \cref{sec:method}, enables intuitive text-only editing by controlling the spatial layout corresponding to each word in the user-provided prompt. In this section, we show several applications using this technique. 
+
+
+
+
+
+\textbf{Text-Only Localized Editing.}
+%
+We first demonstrate localized editing by modifying the user-provided prompt without requiring any user-provided mask. In \cref{fig:cakes}, we depict an example where we generate an image using the prompt ``lemon cake''. Our method allows us to retain the spatial layout, geometry, and semantics when replacing the word ``lemon'' with ``pumpkin'' (top row). Observe that the background is well-preserved, including the top-left lemons transforming into pumpkins. On the other hand, naively feeding the synthesis model with the prompt ``pumpkin cake'' results in a completely different geometry ($3$rd row), even when using the same random seed in a deterministic setting (i.e., DDIM \cite{song2020denoising}). Our method succeeds even for a challenging prompt such as ``pasta cake.'' ($2$nd row) --- the generated cake consists of pasta layers with tomato sauce on top. Another example is provided in \cref{fig:butterfly} where we do not inject the attention of the entire prompt but only the attention of a specific word -- ``butterfly''. This enables the preservation of the original butterfly while changing the rest of the content. Additional results are provided in the appendix (\cref{fig:supp_word_swapp}).
+
+
+
+\input{figures/04_attention_reweight}
+
+
+As can be seen in \cref{fig:attention_level}, our method is not confined to modifying only textures, and it can perform structural modifications, e.g., change a ``bicycle'' to a ``car''. To analyze our attention injection, in the left column we show the results without cross-attention injection, where changing a single word leads to an entirely different outcome. From left to right, we then show the resulting generated image by injecting attention to an increasing number of diffusion steps. Note that the more diffusion steps in which we apply cross-attention injection, the higher the fidelity to the original image. 
+However, the optimal result is not necessarily achieved by applying the injection throughout all diffusion steps. Therefore, we can provide the user with even better control over the fidelity to the original image by changing the number of injection steps.
+
+
+
+
+Instead of replacing one word with another, the user may wish to add a new specification to the generated image. In this case, we keep the attention maps of the original prompt, while allowing the generator to address the newly added words. For example, see \cref{fig:specification} (top), where we add ``crushed'' to the ``car'', resulting in the generation of additional details over the original image while the background is still preserved. See the appendix (\cref{fig:supp_refine}) for more examples.
+
+
+
+
+
+
+
+
+
+
+\textbf{Global editing.}
+%
+Preserving the image composition is not only valuable for localized editing, but also an important aspect of global editing. In this setting, the editing should affect all parts of the image, but still retain the original composition, such as the location and identity of the objects. As shown in \cref{fig:specification} (bottom), we retain the image content while adding ``snow'' or changing the lightning. Additional examples appear in \cref{fig:style_transfer}, including translating a sketch into a photo-realistic image and inducing an artistic style. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\textbf{Fader Control using Attention Re-weighting.}
+%
+While controlling the image by editing the prompt is very effective, we find that it still does not allow full control over the generated image. Consider the prompt ``snowy mountain''. A user may want to control the \emph{amount} of snow on the mountain. However, it is quite difficult to describe the desired amount of snow through text. Instead, we suggest a \emph{fader} control \cite{lample2017fader}, where the user controls the magnitude of the effect induced by a specific word, as depicted in \cref{fig:attention_reweight}. As described in \cref{sec:method}, we achieve such control by re-scaling the attention of the specified word. Additional results are in the appendix (\cref{fig:supp_reweight}).
+
+\input{figures/04_real_images}
+\input{figures/05_limitation}
+
+
+
+
+
+\textbf{Real Image Editing.}
+%
+Editing a real image requires finding an initial noise vector that produces the given input image when fed into the diffusion process. This process, known as \textit{inversion}, has recently drawn considerable attention for GANs, e.g., \cite{zhu2016generative, abdal2019image2stylegan, alaluf2022hyperstyle, roich2021pivotal, zhu2020domain, tov2021designing, Wang2021HighFidelityGI, xia2021gan}, but has not yet been fully addressed for text-guided diffusion models.
+
+
+
+
+In the following, we show preliminary editing results on real images, based on common inversion techniques for diffusion models. First, a rather \naive approach is to add Gaussian noise to the input image, and then perform a predefined number of diffusion steps. Since this approach results in significant distortions,
+we adopt an improved inversion approach \cite{dhariwal2021diffusion,song2020denoising}, which is based on the deterministic DDIM model rather than the DDPM model. We perform the diffusion process in the reverse direction, that is $x_0 \longrightarrow x_T$ instead of $x_T \longrightarrow x_0$, where $x_0$ is set to be the given real image.
+
+
+This inversion process often produces satisfying results, as presented in \cref{fig:real_images}. 
+However, the inversion is not sufficiently accurate in many other cases, as in \cref{fig:limitation}.
+This is partially due to a distortion-editability tradeoff \cite{tov2021designing}, where we recognize that reducing the classifier-free guidance \cite{ho2021classifier} parameter (i.e., reducing the prompt influence) improves reconstruction but constrains our ability to perform significant manipulations. 
+
+
+
+
+To alleviate this limitation, we propose to restore the unedited regions of the original image using a mask, directly extracted from the attention maps. Note that here the mask is generated with no guidance from the user. As presented in \cref{fig:self_inpainting}, this approach works well even using the \naive DDPM inversion scheme (adding noise followed by denoising). Note that the cat's identity is well-preserved under various editing operations, while the mask is produced only from the prompt itself.
+
+
+
+
+
+
+

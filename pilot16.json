@@ -1,0 +1,7 @@
+{
+  "categories": ["1", "5", "6", "7"],
+  "sampling": "per_category",
+  "dev_per_category": 1,
+  "test_per_category": 4,
+  "split_seed": 2026
+}

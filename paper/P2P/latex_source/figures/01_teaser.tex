@@ -1,0 +1,11 @@
+\begin{figure*}[t]
+\centering
+\ifwatermark
+\includegraphics[trim={0 0 0 0},clip,width=\textwidth]{figures_wm/teaser_image.pdf}
+\else
+\includegraphics[trim={0 0 0 0},clip,width=\textwidth]{figures/teaser.pdf}
+\fi
+\caption{Our method provides variety of \emph{Prompt-to-Prompt} editing capabilities. 
+The user can tune the level of influence of an adjective word (top-left), replace items in the image (top-right), specify a style for an image (bottom-left), or make further refinements over the generated image (bottom-right). The manipulations are infiltrated through the cross-attention mechanism of the diffusion model without the need for any specifications over the image pixel space.}
+\label{fig:teaser} 
+\end{figure*}

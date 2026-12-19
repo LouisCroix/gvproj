@@ -1,0 +1,43 @@
+
+\begin{figure*}[t]
+\centering 
+\footnotesize{}
+\begin{overpic}[width=\textwidth]{figures/03_ca_diagram_image.pdf} 
+\put(1.8,32){$\phi\left(z_t\right) $}
+\put(-1,42.5){Pixel features}
+\put(14,42.5){Pixel Queries}
+\put(30,42.5){Tokens Keys}
+\put(29.5,40.5){(from Prompt) }
+
+\put(46.2,41.3){\rotatebox{50}{Attention}}
+\put(49.2,41.6){\rotatebox{50}{maps}}
+\put(68.5,42.5){Tokens Values}
+\put(68.5,40.5){(from Prompt) }
+\put(91,42.5){Output}
+
+\put(72.2,14.6){New weighting}
+
+\put(18,32){$Q$}
+
+\put(34,32){$K$}
+
+\put(53,32){$M_{t}$}
+
+\put(74,32){$V$}
+
+\put(92,32){$\widehat{\phi}\left(z_t\right)$}
+
+\put(1.5, 14){$M_t$}
+
+\put(15,6){$M_{t}^{*}$}
+
+\put(35.5, 14){$M_{t}^{*}$}
+
+\put(48,5){$\widehat{M}_{t}$}
+
+\put(82.5,6){$\widehat{M}_{t}$}
+
+\end{overpic}
+\caption{Method overview. Top: visual and textual embedding are fused using cross-attention layers that produce spatial attention maps for each textual token. Bottom: we control the spatial layout and geometry of the generated image using the attention maps of a source image. This enables various editing tasks through editing the textual prompt only. When swapping a word in the prompt, we inject the source image maps $M_t$, overriding the target image maps $M^*_t$, to preserve the spatial layout. Where in the case of adding a new phrase, we inject only the maps that correspond to the unchanged part of the prompt. Amplify or attenuate the semantic effect of a word achieved by re-weighting the corresponding attention map.} 
+\label{fig:method_diagram} 
+\end{figure*}

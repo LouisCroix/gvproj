@@ -1,0 +1,248 @@
+{
+  "version": "2208.01626v1",
+  "archive_matches_extracted_files": true,
+  "files": 47,
+  "tex_files": 25,
+  "image_files": 16,
+  "image_files_readable": true,
+  "figure_environments": 15,
+  "table_environments": 0,
+  "tabular_environments": 0,
+  "references_checked": 38,
+  "missing_active_references": [],
+  "compiled": false,
+  "compile_note": "No LaTeX compiler is installed in the current environment.",
+  "notes": [
+    "Original macros.tex enables watermarktrue. Seven unused non-watermark alternatives are absent from the official archive; all enabled figure assets exist."
+  ],
+  "references": [
+    {
+      "file": "01_intro.tex",
+      "kind": "input",
+      "reference": "figures/01_teaser",
+      "resolved": "figures/01_teaser.tex"
+    },
+    {
+      "file": "02_related.tex",
+      "kind": "input",
+      "reference": "figures/04_cakes",
+      "resolved": "figures/04_cakes.tex"
+    },
+    {
+      "file": "03_method.tex",
+      "kind": "input",
+      "reference": "figures/03_ca_diagram",
+      "resolved": "figures/03_ca_diagram.tex"
+    },
+    {
+      "file": "03_method.tex",
+      "kind": "input",
+      "reference": "figures/03_bird_and_bear",
+      "resolved": "figures/03_bird_and_bear.tex"
+    },
+    {
+      "file": "03_method.tex",
+      "kind": "input",
+      "reference": "figures/04_butterfly",
+      "resolved": "figures/04_butterfly.tex"
+    },
+    {
+      "file": "03_method.tex",
+      "kind": "input",
+      "reference": "figures/04_attention_level",
+      "resolved": "figures/04_attention_level.tex"
+    },
+    {
+      "file": "03_method.tex",
+      "kind": "input",
+      "reference": "figures/04_specification",
+      "resolved": "figures/04_specification.tex"
+    },
+    {
+      "file": "04_experiments.tex",
+      "kind": "input",
+      "reference": "figures/04_style-transfer",
+      "resolved": "figures/04_style-transfer.tex"
+    },
+    {
+      "file": "04_experiments.tex",
+      "kind": "input",
+      "reference": "figures/04_attention_reweight",
+      "resolved": "figures/04_attention_reweight.tex"
+    },
+    {
+      "file": "04_experiments.tex",
+      "kind": "input",
+      "reference": "figures/04_real_images",
+      "resolved": "figures/04_real_images.tex"
+    },
+    {
+      "file": "04_experiments.tex",
+      "kind": "input",
+      "reference": "figures/05_limitation",
+      "resolved": "figures/05_limitation.tex"
+    },
+    {
+      "file": "05_future.tex",
+      "kind": "input",
+      "reference": "figures/04_self-inpainting",
+      "resolved": "figures/04_self-inpainting.tex"
+    },
+    {
+      "file": "06_appendix.tex",
+      "kind": "input",
+      "reference": "figures/99_word_swap",
+      "resolved": "figures/99_word_swap.tex"
+    },
+    {
+      "file": "06_appendix.tex",
+      "kind": "input",
+      "reference": "figures/99_refine_supp",
+      "resolved": "figures/99_refine_supp.tex"
+    },
+    {
+      "file": "06_appendix.tex",
+      "kind": "input",
+      "reference": "figures/99_reweight_supp",
+      "resolved": "figures/99_reweight_supp.tex"
+    },
+    {
+      "file": "main.tex",
+      "kind": "input",
+      "reference": "macros",
+      "resolved": "macros.tex"
+    },
+    {
+      "file": "main.tex",
+      "kind": "input",
+      "reference": "00_abstract",
+      "resolved": "00_abstract.tex"
+    },
+    {
+      "file": "main.tex",
+      "kind": "input",
+      "reference": "01_intro",
+      "resolved": "01_intro.tex"
+    },
+    {
+      "file": "main.tex",
+      "kind": "input",
+      "reference": "02_related",
+      "resolved": "02_related.tex"
+    },
+    {
+      "file": "main.tex",
+      "kind": "input",
+      "reference": "03_method",
+      "resolved": "03_method.tex"
+    },
+    {
+      "file": "main.tex",
+      "kind": "input",
+      "reference": "04_experiments",
+      "resolved": "04_experiments.tex"
+    },
+    {
+      "file": "main.tex",
+      "kind": "input",
+      "reference": "05_future",
+      "resolved": "05_future.tex"
+    },
+    {
+      "file": "main.tex",
+      "kind": "input",
+      "reference": "06_appendix",
+      "resolved": "06_appendix.tex"
+    },
+    {
+      "file": "figures/01_teaser.tex",
+      "kind": "includegraphics",
+      "reference": "figures_wm/teaser_image.pdf",
+      "resolved": "figures_wm/teaser_image.pdf"
+    },
+    {
+      "file": "figures/03_bird_and_bear.tex",
+      "kind": "includegraphics",
+      "reference": "figures_wm/03_bird_and_bear.pdf",
+      "resolved": "figures_wm/03_bird_and_bear.pdf"
+    },
+    {
+      "file": "figures/03_ca_diagram.tex",
+      "kind": "overpic",
+      "reference": "figures/03_ca_diagram_image.pdf",
+      "resolved": "figures/03_ca_diagram_image.pdf"
+    },
+    {
+      "file": "figures/04_attention_level.tex",
+      "kind": "includegraphics",
+      "reference": "figures_wm/04_attention_level_v2.pdf",
+      "resolved": "figures_wm/04_attention_level_v2.pdf"
+    },
+    {
+      "file": "figures/04_attention_reweight.tex",
+      "kind": "includegraphics",
+      "reference": "figures_wm/04_attention_reweight.pdf",
+      "resolved": "figures_wm/04_attention_reweight.pdf"
+    },
+    {
+      "file": "figures/04_butterfly.tex",
+      "kind": "includegraphics",
+      "reference": "figures_wm/04_butterfly.pdf",
+      "resolved": "figures_wm/04_butterfly.pdf"
+    },
+    {
+      "file": "figures/04_cakes.tex",
+      "kind": "includegraphics",
+      "reference": "figures_wm/04_cakes_v2.pdf",
+      "resolved": "figures_wm/04_cakes_v2.pdf"
+    },
+    {
+      "file": "figures/04_real_images.tex",
+      "kind": "includegraphics",
+      "reference": "figures/04_real_images_v2.pdf",
+      "resolved": "figures/04_real_images_v2.pdf"
+    },
+    {
+      "file": "figures/04_self-inpainting.tex",
+      "kind": "includegraphics",
+      "reference": "figures/04_self-inpainting_v2.pdf",
+      "resolved": "figures/04_self-inpainting_v2.pdf"
+    },
+    {
+      "file": "figures/04_specification.tex",
+      "kind": "includegraphics",
+      "reference": "figures_wm/04_specification_v2.pdf",
+      "resolved": "figures_wm/04_specification_v2.pdf"
+    },
+    {
+      "file": "figures/04_style-transfer.tex",
+      "kind": "includegraphics",
+      "reference": "figures/04_style-transfer_image.pdf",
+      "resolved": "figures/04_style-transfer_image.pdf"
+    },
+    {
+      "file": "figures/05_limitation.tex",
+      "kind": "includegraphics",
+      "reference": "figures/05_limitations_image.pdf",
+      "resolved": "figures/05_limitations_image.pdf"
+    },
+    {
+      "file": "figures/99_refine_supp.tex",
+      "kind": "includegraphics",
+      "reference": "figures_wm/99_refine_supp_wm.pdf",
+      "resolved": "figures_wm/99_refine_supp_wm.pdf"
+    },
+    {
+      "file": "figures/99_reweight_supp.tex",
+      "kind": "includegraphics",
+      "reference": "figures_wm/99_reweight_supp_wm.pdf",
+      "resolved": "figures_wm/99_reweight_supp_wm.pdf"
+    },
+    {
+      "file": "figures/99_word_swap.tex",
+      "kind": "includegraphics",
+      "reference": "figures_wm/99_word_swap.pdf",
+      "resolved": "figures_wm/99_word_swap.pdf"
+    }
+  ]
+}

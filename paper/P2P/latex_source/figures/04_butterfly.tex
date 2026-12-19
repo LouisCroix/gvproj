@@ -1,0 +1,13 @@
+\begin{figure*}
+\centering
+``A photo of a butterfly on...'' \\
+\ifwatermark
+\includegraphics[trim={0 0 0 0},clip,width=\textwidth]{figures_wm/04_butterfly.pdf} 
+\else
+\includegraphics[trim={0 0 0 0},clip,width=\textwidth]{figures/04_butterfly.pdf} 
+\fi
+ 
+\caption{
+Object preservation. By injecting only the attention weights of the word ``butterfly", taken from the top-left image, we can preserve the structure and appearance of a single item while replacing its context. Note how the butterfly sits on top of all objects in a very plausible manner. }
+\label{fig:butterfly} 
+\end{figure*}

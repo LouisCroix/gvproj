@@ -1,0 +1,10 @@
+\begin{figure*}[t]
+\centering
+\ifwatermark
+\includegraphics[trim={0 0 0 0},clip,width=\textwidth]{figures_wm/04_attention_level_v2.pdf}
+\else
+\includegraphics[trim={0 0 0 0},clip,width=\textwidth]{figures/04_attention_level.pdf}
+\fi
+\caption{Attention injection through a varied number of diffusion steps. On the top, we show the source image and prompt. In each row, we modify the content of the image by replacing a single word in the text and injecting the cross-attention maps of the source image ranging from 0\% (on the left) to 100\% (on the right) of the diffusion steps. Notice that on one hand, without our method, none of the source image content is guaranteed to be preserved. On the other hand, injecting the cross-attention throughout all the diffusion steps may over-constrain the geometry, resulting in low fidelity to the text prompt, e.g., the car (3rd row) becomes a bicycle with full cross-attention injection.} 
+\label{fig:attention_level} 
+\end{figure*}
